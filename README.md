@@ -6,6 +6,10 @@ ROK Desktop 授权、下载与更新页面。
 - 最新版本下载：https://github.com/TeL2879/roklock-releases/releases/latest
 - 激活方式：下载 EXE 后输入卡密，一机一码
 
+## 搜索关键词
+
+TDD / tdd / 铁手 / 全自动铁手挂机 / roktdd
+
 ## 技术特性
 
 - **图像识别**：基于 OpenCV 模板匹配，支持多分辨率适配
